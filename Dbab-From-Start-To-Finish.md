@@ -1,6 +1,6 @@
 # Dbab From Start To Finish
 
-The following introduction is kept here _only for historic reference_ as it might not apply to your distro any more (e.g., modern `Ubuntu` no longer use `/etc/network/interfaces` to config static IP any more). It was for `dbab` at or over [version 1.3.1](https://github.com/suntong/dbab/releases/tag/v1.3.1), which is incompatible with previous version (1.2.x) as the configuration files have been renamed. The latest version of this article is [available here](https://github.com/suntong/dbab/blob/master/src/dbab.md).
+The following introduction is kept here _only for historic reference_ as it might not apply to your distro any more (e.g., modern `Ubuntu` no longer use `/etc/network/interfaces` to config static IP any more). It was for `dbab` at or over [version 1.3.1](https://github.com/suntong/dbab/releases/tag/v1.3.1), which is incompatible with previous version (1.2.x) as the configuration files have been renamed. The latest (much simplified) version of this article is [available here](https://github.com/suntong/dbab/blob/master/src/dbab.md).
 
 <a name="advantages"/>
 
