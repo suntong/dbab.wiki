@@ -30,7 +30,9 @@ Now let's start. First, if you haven't done [switching from dynamic IP to static
 
 and check out [why to do that](http://sfxpt.wordpress.com/2011/02/21/the-best-ad-blocking-method/#Pixelserv_server_IP_address) as well if you want. 
 
-Here is a recap what I did to configure my machine with the `192.168.2.102` static IP and a second one of `192.168.2.101`:
+The following might not apply to your distro any more. E.g., modern `Ubuntu` no longer use `/etc/network/interfaces` to config static IP, and I grew tired of tracking how it is done, throughout all its changes, which is convoluted to me at best. Please refer to other helps, if you're not doing it this way, as configuring the static and second IP is out of the scope of this document. But for me to be able to carry on the following, all I did was `apt-get install ifupdown`, to get of the messy convoluted entangled *"modern"* solution.
+
+So, again, here is a recap what I did to configure my machine with the `192.168.2.102` static IP and a second one of `192.168.2.101`:
 
 ```bash
 cat << EOF > /etc/network/interfaces
