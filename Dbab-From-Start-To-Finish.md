@@ -30,7 +30,7 @@ Now let's start. First, if you haven't done [switching from dynamic IP to static
 
 and check out [why to do that](http://sfxpt.wordpress.com/2011/02/21/the-best-ad-blocking-method/#Pixelserv_server_IP_address) as well if you want. 
 
-The following might not apply to your distro any more. E.g., modern `Ubuntu` no longer use `/etc/network/interfaces` to config static IP, and I grew tired of tracking how it is done, throughout all its changes, which is convoluted to me at best. But for me to be able to carry on the following, all I did was `apt install ifupdown`, to get out of the messy, time-wasting, convoluted and entangled *"modern"* solution. YMMV. Please refer to other helps (like [this one](https://itsfoss.com/static-ip-ubuntu/)), if needed, as configuring the static and second IP is out of the scope of this document. 
+The following might not apply to your distro any more. E.g., modern `Ubuntu` no longer use `/etc/network/interfaces` to config static IP, and I grew tired of tracking how it is done, throughout all its changes, which is convoluted to me at best. But for me to be able to carry on the following, all I did was `apt install ifupdown`, to get out of the messy, time-wasting, convoluted and entangled *"modern"* solution. YMMV. Please refer to other helps (like [this one](https://itsfoss.com/static-ip-ubuntu/), [this one](https://itsfoss.com/restart-network-ubuntu/), etc), if needed, as configuring the static and second IP is out of the scope of this document. 
 
 So, again, here is a recap what I did to configure my machine with the `192.168.2.102` static IP and a second one of `192.168.2.101`:
 
