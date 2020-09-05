@@ -73,7 +73,7 @@ Processing triggers for ureadahead (0.100.0-20) ...
 ## Configuring `dbab`
 
 <details>
-<summary>
+<summary>(Click to expand)
 <ul>
   <li>Set some custom variables</li>
   <li>Do the configuration</li>
