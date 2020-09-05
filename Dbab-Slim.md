@@ -89,7 +89,6 @@ server_domain=eastus.cloudapp.azure.com
 
 server_ip_r=`hostname -i`
 server_ip_v=$server_ip_r
-server_gateway=`echo $server_ip_v | sed 's/\\.[^.]*$//'`
 
 # - Do the configuration
 
