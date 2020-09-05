@@ -74,21 +74,21 @@ Processing triggers for ureadahead (0.100.0-20) ...
 
 <details>
 <summary>
-- Set some custom variables
-- Do the configuration
+Configuring `dbab`
 </summary>
 
 ```shell
-server_hostname_r=my-short-hostname
-server_ip_v=$server_hostname_r
+# - Set some custom variables
 
-# my.FQDN
+server_hostname_r=my-short-hostname
+# my FQDN
 server_domain=eastus.cloudapp.azure.com
 
 server_ip_r=`hostname -i`
 server_ip_v=$server_ip_r
 server_gateway=`echo $server_ip_v | sed 's/\\.[^.]*$//'`
 
+# - Do the configuration
 cp -v /usr/share/doc/dbab/dbab-dnsmasq.DNS.conf /etc/dnsmasq.d
 echo $server_ip_r $server_hostname_r.$server_domain $server_hostname_r | tee /etc/dnsmasq.hosts
 echo $server_ip_v | tee /etc/dbab/dbab.addr
