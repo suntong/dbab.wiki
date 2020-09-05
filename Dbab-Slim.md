@@ -74,7 +74,10 @@ Processing triggers for ureadahead (0.100.0-20) ...
 
 <details>
 <summary>
-Configuring `dbab`
+<ul>
+  <li>Set some custom variables</li>
+  <li>Do the configuration</li>
+</ul>
 </summary>
 
 ```shell
@@ -89,6 +92,7 @@ server_ip_v=$server_ip_r
 server_gateway=`echo $server_ip_v | sed 's/\\.[^.]*$//'`
 
 # - Do the configuration
+
 cp -v /usr/share/doc/dbab/dbab-dnsmasq.DNS.conf /etc/dnsmasq.d
 echo $server_ip_r $server_hostname_r.$server_domain $server_hostname_r | tee /etc/dnsmasq.hosts
 echo $server_ip_v | tee /etc/dbab/dbab.addr
