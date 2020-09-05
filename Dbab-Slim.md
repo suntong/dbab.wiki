@@ -40,6 +40,7 @@ Debian has the [latest version of `dbab`](https://tracker.debian.org/pkg/dbab), 
 <summary>
 apt-get install -y dbab
 </summary>
+
 ```shell
 $ apt-get install -y dbab
 The following NEW packages will be installed:
@@ -65,4 +66,5 @@ Processing triggers for systemd (237-3ubuntu10.38) ...
 Processing triggers for man-db (2.8.3-2) ...
 Processing triggers for ureadahead (0.100.0-20) ...
 ```
+
 </details>
