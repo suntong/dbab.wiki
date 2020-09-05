@@ -28,5 +28,41 @@ ii dnsutils  amd64 Clients provided with BIND
 
 Let's start from here. 
 
+All the following assumed done as `root`, after `sudo su -`.
+
+Debian has the [latest version of `dbab`](https://tracker.debian.org/pkg/dbab), if you are using Ubuntu but it's version is not the latest, us the following PPA for the installation repo instead:
+
+`add-apt-repository -y ppa:suntong001/ppa`
+
 ## Installing `dbab`
 
+<details>
+<summary>
+apt-get install -y dbab
+</summary>
+```shell
+$ apt-get install -y dbab
+The following NEW packages will be installed:
+  dbab
+0 upgraded, 1 newly installed, 0 to remove.
+Need to get 21.8 kB of archives.
+After this operation, 68.6 kB of additional disk space will be used.
+Get:1 http://ppa.launchpad.net/suntong001/ppa/ubuntu bionic/main amd64 dbab all 1.5.01-2 [21.8 kB]
+Fetched 21.8 kB in 0s (94.3 kB/s)
+Selecting previously unselected package dbab.
+(Reading database ... 150082 files and directories currently installed.)
+Preparing to unpack .../archives/dbab_1.5.01-2_all.deb ...
+Unpacking dbab (1.5.01-2) ...
+Processing triggers for ureadahead (0.100.0-20) ...
+Setting up dbab (1.5.01-2) ...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100  121k    0  121k    0     0   191k      0 --:--:-- --:--:-- --:--:--  191k
+File /etc/dnsmasq.d/dbab-map.adblock.conf updated.
+File /etc/dnsmasq.d/dbab-map.trashsites.conf updated.
+Created symlink /etc/systemd/system/multi-user.target.wants/dbab.service -> /lib/systemd/system/dbab.service.
+Processing triggers for systemd (237-3ubuntu10.38) ...
+Processing triggers for man-db (2.8.3-2) ...
+Processing triggers for ureadahead (0.100.0-20) ...
+```
+</details>
