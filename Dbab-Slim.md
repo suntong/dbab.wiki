@@ -116,8 +116,13 @@ That should be it, about `dbab` configuration.
 
 If you have systemd-resolve running, like in Azure VM, you need to disable it for `dnsmasq` to work.
 
+<details>
+<summary>
+Disable systemd-resolve
+</summary>
+
 ```sh
-lsof -i :53
+$ lsof -i :53
 COMMAND   PID            USER   FD   TYPE DEVICE SIZE/OFF NODE NAME
 systemd-r 862 systemd-resolve   12u  IPv4  26019      0t0  UDP localhost:domain 
 systemd-r 862 systemd-resolve   13u  IPv4  26020      0t0  TCP localhost:domain (LISTEN)
@@ -130,7 +135,7 @@ systemctl status systemd-resolved.service
 
 systemctl restart dnsmasq.service
 
-lsof -i :53
+$ lsof -i :53
 COMMAND    PID    USER   FD   TYPE  DEVICE SIZE/OFF NODE NAME
 dnsmasq 108208 dnsmasq    4u  IPv4 4825156      0t0  UDP 172.17.0.1:domain 
 dnsmasq 108208 dnsmasq    5u  IPv4 4825157      0t0  TCP 172.17.0.1:domain (LISTEN)
@@ -138,6 +143,8 @@ dnsmasq 108208 dnsmasq    6u  IPv4 4825158      0t0  UDP 172.20.0.1:domain
 dnsmasq 108208 dnsmasq    7u  IPv4 4825159      0t0  TCP 172.20.0.1:domain (LISTEN)
 . . .
 ```
+
+</details>
 
 ### Disable web server
 
@@ -180,7 +187,7 @@ curl -s --dump-header - 101order.com/any/path/to/order/item
 
 <details>
 <summary>
-Execution log
+Sample Execution Output
 </summary>
 
 ```shell
