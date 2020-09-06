@@ -108,7 +108,7 @@ systemctl restart dnsmasq.service
 
 </details>
 
-Note, `server_ip_v=$server_ip_r` seems to be a duplicate but it is inherited from the [dual-IP configuration](https://github.com/suntong/dbab/wiki/Dbab-From-Start-To-Finish), and left as-is for its logical clarity, representing the real and virtual IP of the host. 
+Note, `server_ip_r` and `server_ip_v` are inherited from the [dual-IP configuration](https://github.com/suntong/dbab/wiki/Dbab-From-Start-To-Finish), and represent the real and virtual IP of the host.
 
 That should be it, about `dbab` configuration. 
 
