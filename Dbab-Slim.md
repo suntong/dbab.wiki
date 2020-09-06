@@ -1,6 +1,6 @@
 # Dbab Slim -- Dbab without DHCP and Squid
 
-Dbab not just has to be a [SOHO server](https://github.com/suntong/dbab/wiki/Dbab-From-Start-To-Finish), it can slim down to just do ads filtering for you box as well. I.e., for your laptop that you'd use anywhere, or your VMs in Azure or other cloud hosting environments. 
+Dbab not just has to be a [SOHO server](https://github.com/suntong/dbab/wiki/Dbab-From-Start-To-Finish), it can slim down to just do merely ads filtering for you box as well. I.e., for your laptop that you'd use anywhere, or your VMs in Azure or other cloud hosting environments, to enjoy an Ads-Free-Browsing experience. 
 
 ## Case 1, for VM in Azure
 
