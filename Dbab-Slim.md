@@ -255,7 +255,7 @@ Voila!, no ads any more!!
 
 <details>
 <summary>
-Enjoy Ads Free Browsing
+<p style="font-size:160%;color:green">Enjoy Ads Free Browsing</p>
 </summary>
 
 **Before:**
