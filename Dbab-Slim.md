@@ -83,9 +83,10 @@ Processing triggers for ureadahead (0.100.0-20) ...
 ```shell
 # - Set some custom variables
 
-server_hostname_r=my-short-hostname
 # my FQDN
 server_domain=eastus.cloudapp.azure.com
+
+server_hostname_r=`hostname`
 
 server_ip_r=`hostname -i`
 server_ip_v=$server_ip_r
@@ -97,8 +98,37 @@ echo $server_ip_r $server_hostname_r.$server_domain $server_hostname_r | tee /et
 echo $server_ip_v | tee /etc/dbab/dbab.addr
 ln -vs /usr/sbin/dbab-get-list /etc/cron.monthly/
 
+# restart dnsmasq
+systemctl restart dnsmasq.service
+
 ```
 
 </details>
 
-That should be it. 
+Note, `server_ip_v=$server_ip_r` seems to be a duplicate but it is inherited from the [dual-IP configuration](https://github.com/suntong/dbab/wiki/Dbab-From-Start-To-Finish), and left as-is for its logical clarity, representing the real and virtual IP of the host. 
+
+That should be it, about `dbab` configuration. 
+
+### Disable web server
+
+If you have a web server, like in Azure VM, you need to disable it for `dbab` to work (if you do need to keep the web server, you need to use the [dual-IP configuration](https://github.com/suntong/dbab/wiki/Dbab-From-Start-To-Finish)). Here is how, using Azure's `lighttpd` as an example:
+
+```sh
+systemctl status lighttpd.service
+systemctl stop lighttpd.service
+systemctl disable lighttpd.service
+systemctl status lighttpd.service
+```
+
+
+## Run and test `dbab`
+
+Run `dbab`:
+
+```sh
+systemctl start dbab.service
+systemctl status dbab.service
+```
+
+Test `dbab`
+
