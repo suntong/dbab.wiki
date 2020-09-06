@@ -247,11 +247,23 @@ Content-length: 43
 
 ## Reason I'm doing for my Azure VM
 
-I'm using the headless chrome [`puppeteer`](https://github.com/puppeteer/puppeteer) to screenshot web pages periodically. It was working pretty well until [stockcharts.com](https://stockcharts.com/h-sc/ui?s=$TRAN) decided to put in ads a few weeks ago:
-
-![](https://img.vim-cn.com/1f/70b80cf2fd172eecf5f8aa0693393209ca9472.png)
+I'm using the headless chrome [`puppeteer`](https://github.com/puppeteer/puppeteer) to screenshot web pages periodically. It was working pretty well until [stockcharts.com](https://stockcharts.com/h-sc/ui?s=$TRAN) decided to put in ads a few weeks ago.
 
 If you take a look at the [source code of the ads](https://stockcharts.com/h-sc/ui?s=$TRAN), you might agree with me that trying to get rid of the ads with [`puppeteer`](https://github.com/puppeteer/puppeteer) itself would be an arduous job, something that would take me for days for its difficulties. Then I thought of my `dbab`, and after just several minutes --
 
 Voila!, no ads any more!!
 
+<details>
+<summary>
+Enjoy Ads Free Browsing
+</summary>
+
+**Before:**
+
+![](https://img.vim-cn.com/1f/70b80cf2fd172eecf5f8aa0693393209ca9472.png)
+
+**After:**
+
+![](https://img.vim-cn.com/91/2c4ebdd73c6c4eb063fcf462a4d485fa6b5d2b.png)
+
+</details>
