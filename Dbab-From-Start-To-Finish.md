@@ -31,7 +31,7 @@ In [dbab-packer synopsis](https://github.com/suntong/dbab-packer#synopsis), the 
 
 ```sh
 ip a add 192.168.0.101/24 dev eth0
-ip a add 192.168.0.100/24 dev eth0
+ip a add 192.168.0.102/24 dev eth0
 ```
 
 It adds two static IPs on top of the dynamic IP address you get from your router. So you can carry on the build and start the `dbab` docker container step without switching the system from dynamic IP to static IP.
