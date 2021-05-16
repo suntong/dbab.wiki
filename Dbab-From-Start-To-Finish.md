@@ -23,7 +23,22 @@ The `dbab` is however, using an entirely different approach for ad blocking. It'
 
 ## Static IP
 
-Now let's start. First, if you haven't done [switching from dynamic IP to static IP](http://sfxpt.wordpress.com/2014/05/11/use-dbab-under-ubuntu-14-04-trusty/) yet, check it out first for how to
+Regarding the static IP, my current practice is a two-step approach. 
+
+### Step 1
+
+In [dbab-packer synopsis](https://github.com/suntong/dbab-packer#synopsis), the second step is to build the `dbab` docker container, then start it. This step requires that your system already have two static IPs that are ready for use, whereas the typical case is that your system is boot off based on your router's DNS and DHCP setting, meaning you only have a single dynamic IP address. However, that's easy to correct, by simply using the following commands:
+
+```sh
+ip a add 192.168.0.101/24 dev eth0
+ip a add 192.168.0.100/24 dev eth0
+```
+
+It adds two static IPs on top of the dynamic IP address you get from your router. So you can carry on the build and start the `dbab` docker container step without switching the system from dynamic IP to static IP.
+
+### Step 2
+
+When everything is done, including _"Boot up another machine/device, verify that DHCP and DNS service are working fine"_, then it is time to [switch the system from dynamic IP to static IP](http://sfxpt.wordpress.com/2014/05/11/use-dbab-under-ubuntu-14-04-trusty/), check it out, for how to
 
 - configure the static IP, and
 - add a second static IP address
