@@ -104,3 +104,10 @@ cp ~/dbab-map.trashsites.conf /etc/dnsmasq.d/dbab-map.trashsites.conf
 service dnsmasq restart
 
 ```
+
+#### Notes
+
+- Because such content farming sites come and go, and won't stay on top of the google hit for long, there is no way for `dbab` to handle them automatically. I.e., 
+- The above [`dbab` Solution](#solution) is the best semi-automatic approach for such situation.
+- When the sites are gone, or when you're uninstalling `dbab` somehow, remember to remove those `trashsites-*.conf` files yourself.
+
