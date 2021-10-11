@@ -14,6 +14,22 @@ https://www.google.com/search?q=C语言二进制输出
 
 Go directly to [the `dbab` Solution](#solution).
 
+
+### TOC
+
+* [Synopsis](https://github.com/suntong/dbab/wiki/Tips:-Add-on-batch-blocking-content-farming-sites#synopsis)
+* [TL'DR](https://github.com/suntong/dbab/wiki/Tips:-Add-on-batch-blocking-content-farming-sites#tldr)
+* [Situation](https://github.com/suntong/dbab/wiki/Tips:-Add-on-batch-blocking-content-farming-sites#situation)
+  * [Now](https://github.com/suntong/dbab/wiki/Tips:-Add-on-batch-blocking-content-farming-sites#now)
+  * [Should be](https://github.com/suntong/dbab/wiki/Tips:-Add-on-batch-blocking-content-farming-sites#should-be)
+* [Reason](https://github.com/suntong/dbab/wiki/Tips:-Add-on-batch-blocking-content-farming-sites#reason)
+* [Consequences](https://github.com/suntong/dbab/wiki/Tips:-Add-on-batch-blocking-content-farming-sites#consequences)
+* [Solutions](https://github.com/suntong/dbab/wiki/Tips:-Add-on-batch-blocking-content-farming-sites#solutions)
+* [The `dbab` Solution](https://github.com/suntong/dbab/wiki/Tips:-Add-on-batch-blocking-content-farming-sites#the-dbab-solution)
+  * [Summary](https://github.com/suntong/dbab/wiki/Tips:-Add-on-batch-blocking-content-farming-sites#summary)
+  * [Details](https://github.com/suntong/dbab/wiki/Tips:-Add-on-batch-blocking-content-farming-sites#details)
+  * [Notes](https://github.com/suntong/dbab/wiki/Tips:-Add-on-batch-blocking-content-farming-sites#notes)
+
 ### Situation
 
 #### Now
