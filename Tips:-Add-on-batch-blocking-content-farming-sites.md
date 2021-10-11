@@ -78,7 +78,7 @@ Google 中文搜索结果包含了相当一部分的内容农场式条目，其�
 ### Solutions
 
 - You can either install some browser plugin that actively filter over-5-thousand entries for you on your ever page load, reload or refresh, or,
-- You can use `dbab` to black list them, which doesn't solve the google search result pollution, but will at least help you when you accidentally click into any of the over-5-thousand sites, or,
+- You can use `dbab` to black list them, which doesn't solve the google search result pollution, but will at least help you when you accidentally click into any of the over-5-thousand sites that one would have no way to remember them all, or,
 - You can do nothing as Google is [constantly fighting with them](https://github.com/suntong/dbab/wiki/Dbab-From-Start-To-Finish#faq-how-to-blacklist-those-bad-sites), and those fake top hits will eventually disappear.
 
 <a name="solution"/>
